@@ -1,0 +1,12 @@
+# Core: connect to Databricks SQL from Python
+databricks-sql-connector
+
+# Common data handling (useful for exporting/query results like CSV/Excel workflows)
+pandas
+pyarrow
+
+# Optional but common: SQLAlchemy integration (only needed if you use SQLAlchemy engines)
+sqlalchemy
+
+# Optional: environment-based configuration (only needed if you load credentials from .env files)
+python-dotenv
