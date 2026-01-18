@@ -1,4 +1,9 @@
-# Choice of Lakehouse Architecture for Data Warehousing
+
+# ADR 0001: Choice of Lakehouse Architecture for Data Warehousing
+
+## Status
+
+**Accepted**
 
 ## Context
 

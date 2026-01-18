@@ -1,0 +1,11 @@
+# ADR Index
+
+This index provides a structured overview of the Architecture Decision Records (ADRs) for the data platform.
+
+## Decisions
+
+- [ADR 0001: Choice of Lakehouse Architecture for Data Warehousing](0001-choice-of-lakehouse-architecture.md) — Adopt Databricks SQL Lakehouse as the unified platform (governance via Unity Catalog, Three-Level Namespace).
+- [ADR 0002: Use of Serverless Compute Warehouses](0002-use-of-serverless-compute-warehouses.md) — Standardize on serverless SQL Warehouses for fast startup, elastic scaling, and caching benefits.
+- [ADR 0003: Implementing the Three-Level Namespace with Unity Catalog](0003-implementing-three-level-namespace-with-unity-catalog.md) — Enforce `Catalog → Schema → Object` naming for consistent governance and discoverability.
+- [ADR 0004: Standardizing on Medallion Architecture](0004-standardizing-on-medallion-architecture.md) — Adopt Bronze/Silver/Gold layering with BI consumption primarily on Gold views.
+- [ADR 0005: Integrating AI Assistance for BI Teams](0005-integrating-ai-assistance-for-bi-teams.md) — Use Databricks SQL AI features to accelerate query authoring, exploration, and visualization.
